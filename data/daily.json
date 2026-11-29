@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-11-29",
+    "qid": "d20261129",
+    "text": "Faut-il alourdir les peines contre les médias qui publient des éléments couverts par le secret de l'enquête ?",
+    "ctx": "Marine Le Pen le propose si elle est élue : selon elle, ces publications violent la loi et peuvent nuire à des personnes visées sans « charge sérieuse ». Elle assure ne pas remettre en cause le secret des sources, qui protège les informateurs des journalistes.",
+    "theme": "société",
+    "origin": "RN",
+    "src": [
+      [
+        "Boursorama, 27 nov. 2026",
+        "https://www.boursorama.com/actualite-economique/actualites/si-elle-est-elue-le-pen-veut-obliger-les-journalistes-a-respecter-le-secret-des-enquetes-f757a3100ad6553458da0c7085f25061"
+      ],
+      [
+        "Politique Matin, 28 nov. 2026",
+        "https://www.politiquematin.fr/interviews-politiques-28-novembre-2026"
+      ]
+    ]
+  },
+  {
     "date": "2026-11-28",
     "qid": "d20261128",
     "text": "Faut-il durcir fortement les conditions d'obtention des titres de séjour ?",
