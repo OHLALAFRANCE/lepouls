@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-11-30",
+    "qid": "d20261130",
+    "text": "Faut-il encadrer temporairement les prix de certains produits de première nécessité ?",
+    "ctx": "Le député Alexis Corbière défend un blocage ciblé des prix des produits essentiels, jugeant insuffisante la hausse du Smic annoncée par le gouvernement. Le gouvernement, qui vise 5 % de déficit en 2027, veut financer toute dépense nouvelle par des économies.",
+    "theme": "pouvoir d'achat",
+    "origin": "gauche",
+    "src": [
+      [
+        "Politique Matin, 29 nov. 2026",
+        "https://www.politiquematin.fr/interviews-politiques-29-novembre-2026"
+      ],
+      [
+        "Politique Matin, 28 nov. 2026",
+        "https://www.politiquematin.fr/interviews-politiques-28-novembre-2026"
+      ]
+    ]
+  },
+  {
     "date": "2026-11-29",
     "qid": "d20261129",
     "text": "Faut-il alourdir les peines contre les médias qui publient des éléments couverts par le secret de l'enquête ?",
