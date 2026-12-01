@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-01",
+    "qid": "d20261201",
+    "text": "Faut-il suspendre pendant un mois une chaîne de télévision jugée en défaut de pluralisme ?",
+    "ctx": "Reporters sans frontières demande à l'Arcom, le régulateur de l'audiovisuel, de suspendre CNews un mois pour « défaut de pluralisme ». Le député RN Sébastien Chenu défend la chaîne au nom de la liberté d'expression et accuse la gauche de vouloir faire taire des voix opposées.",
+    "theme": "société",
+    "origin": "actualité",
+    "src": [
+      [
+        "Politique Matin, 30 nov. 2026",
+        "https://www.politiquematin.fr/sebastien-chenu-europe-1-cnews-rsf-suspension-30-novembre-2026"
+      ]
+    ]
+  },
+  {
     "date": "2026-11-30",
     "qid": "d20261130",
     "text": "Faut-il encadrer temporairement les prix de certains produits de première nécessité ?",
