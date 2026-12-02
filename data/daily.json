@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-02",
+    "qid": "d20261202",
+    "text": "Faut-il exiger au moins 70 % de contenu européen dans les voitures assemblées en Europe ?",
+    "ctx": "Paris défend ce seuil dans un texte européen en discussion ; le ministre de l'Industrie Sébastien Martin cite l'usine BYD prévue en Moselle. Il admet que l'objectif de deux millions de voitures électriques produites en France en 2030 sera difficile à atteindre.",
+    "theme": "Europe",
+    "origin": "actualité",
+    "src": [
+      [
+        "Politique Matin, 1er déc. 2026",
+        "https://www.politiquematin.fr/sebastien-martin-france-inter-voitures-electriques-objectif-2030-1er-decembre-2026"
+      ]
+    ]
+  },
+  {
     "date": "2026-12-01",
     "qid": "d20261201",
     "text": "Faut-il suspendre pendant un mois une chaîne de télévision jugée en défaut de pluralisme ?",
