@@ -1,5 +1,27 @@
 [
   {
+    "date": "2026-12-04",
+    "qid": "d20261204",
+    "text": "Faut-il que la France quitte le commandement militaire intégré de l'OTAN ?",
+    "ctx": "Marine Le Pen le propose après la guerre en Ukraine ; l'accord LFI-Écologistes prévoit d'en sortir après un vote de l'Assemblée. Jean-Yves Le Drian y voit un « mauvais signal » aux alliés, Jean-Noël Barrot un projet « dangereux » qui priverait l'industrie de défense de clients.",
+    "theme": "défense",
+    "origin": "transpartisan",
+    "src": [
+      [
+        "Politique Matin, 3 déc. 2026",
+        "https://www.politiquematin.fr/jean-yves-le-drian-france-2-commandement-integre-otan-ukraine-3-decembre-2026"
+      ],
+      [
+        "LCP, 1er déc. 2026",
+        "https://lcp.fr/actualites/presidentielle-legislatives-ukraine-6e-republique-ce-que-contient-l-accord-entre-les"
+      ],
+      [
+        "Stéphane Larue, 2 déc. 2026",
+        "https://stephanelarue.com/sortie-de-lotan-ce-que-proposent-vraiment-melenchon-et-le-pen-cibles-par-barrot/"
+      ]
+    ]
+  },
+  {
     "date": "2026-12-03",
     "qid": "d20261203",
     "text": "Faut-il autoriser et rembourser le dépistage des anomalies chromosomiques des embryons lors d'une FIV ?",
