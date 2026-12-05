@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-05",
+    "qid": "d20261205",
+    "text": "Faut-il profiter de l'intelligence artificielle pour réduire le nombre de fonctionnaires ?",
+    "ctx": "Selon Bruno Retailleau, l'IA libérerait l'équivalent de 300 000 postes : 150 000 agents redéployés sur le terrain, 150 000 départs à la retraite non remplacés. Raphaël Glucksmann et Marine Le Pen contestent ces suppressions, notamment chez les policiers et soignants.",
+    "theme": "travail",
+    "origin": "droite",
+    "src": [
+      [
+        "Politique Matin, 4 déc. 2026",
+        "https://www.politiquematin.fr/debat-ia-bfmtv-retailleau-150000-postes-fonctionnaires-4-decembre-2026"
+      ]
+    ]
+  },
+  {
     "date": "2026-12-04",
     "qid": "d20261204",
     "text": "Faut-il que la France quitte le commandement militaire intégré de l'OTAN ?",
