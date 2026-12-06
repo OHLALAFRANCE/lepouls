@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-06",
+    "qid": "d20261206",
+    "text": "Faut-il imposer une limite de temps quotidienne aux 13-14 ans sur chaque réseau social ?",
+    "ctx": "Le projet européen EU Kids Act prévoit au plus une heure par jour et par service. Un rapport du Sénat préfère une limite fixée par les parents, sous un plafond national et commune à toutes les applis, et seulement une fois la vérification d'âge fiable.",
+    "theme": "société",
+    "origin": "transpartisan",
+    "src": [
+      [
+        "Politique Matin, 4 déc. 2026",
+        "https://www.politiquematin.fr/senat-eu-kids-act-controle-parental-temps-ecran"
+      ]
+    ]
+  },
+  {
     "date": "2026-12-05",
     "qid": "d20261205",
     "text": "Faut-il profiter de l'intelligence artificielle pour réduire le nombre de fonctionnaires ?",
