@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-07",
+    "qid": "d20261207",
+    "text": "Faut-il geler les pensions et les prestations sociales plutôt que d'augmenter les impôts ?",
+    "ctx": "Bruno Le Maire défend la désindexation des retraites et des prestations pour restaurer la confiance dans les comptes publics et réduire le coût de la dette, sans hausse d'impôts. Pour Edwige Diaz (RN), maintenir l'indexation des pensions est une « ligne rouge ».",
+    "theme": "pouvoir d'achat",
+    "origin": "centre",
+    "src": [
+      [
+        "Politique Matin, 6 déc. 2026",
+        "https://www.politiquematin.fr/bruno-le-maire-lci-desindexation-retraites-prestations-budget-6-decembre-2026"
+      ]
+    ]
+  },
+  {
     "date": "2026-12-06",
     "qid": "d20261206",
     "text": "Faut-il imposer une limite de temps quotidienne aux 13-14 ans sur chaque réseau social ?",
