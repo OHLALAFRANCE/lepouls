@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-09",
+    "qid": "d20261209",
+    "text": "Faut-il soumettre à conditions les exonérations de cotisations patronales accordées aux entreprises ?",
+    "ctx": "La députée PS Béatrice Bellay veut mettre fin aux exonérations générales accordées sans contrepartie, idéalement en les conditionnant. Bruno Le Maire met en garde : les supprimer pourrait fragiliser les PME qui manquent de trésorerie ou de commandes.",
+    "theme": "fiscalité",
+    "origin": "gauche",
+    "src": [
+      [
+        "Politique Matin, 8 déc. 2026",
+        "https://www.politiquematin.fr/beatrice-bellay-bfmtv-exonerations-cotisations-budget-social-8-decembre-2026"
+      ],
+      [
+        "Politique Matin, 6 déc. 2026",
+        "https://www.politiquematin.fr/bruno-le-maire-lci-desindexation-retraites-prestations-budget-6-decembre-2026"
+      ]
+    ]
+  },
+  {
     "date": "2026-12-08",
     "qid": "d20261208",
     "text": "Faut-il réserver une aide publique allant jusqu'à 10 000 € aux voitures électriques fabriquées en France ?",
