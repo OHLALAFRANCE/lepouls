@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-11",
+    "qid": "d20261211",
+    "text": "Faut-il revenir à un mandat présidentiel de sept ans ?",
+    "ctx": "Pour Edwige Diaz (RN), un septennat donnerait plus de temps pour agir et découplerait présidentielle et législatives ; son parti débat encore d'un mandat unique ou renouvelable. Julien Cornillet, porte-parole de Gabriel Attal, juge que « cinq ans suffisaient pour agir ».",
+    "theme": "institutions",
+    "origin": "RN",
+    "src": [
+      [
+        "Politique Matin, 10 déc. 2026",
+        "https://www.politiquematin.fr/edwige-diaz-bfmtv-septennat-julien-cornillet-10-decembre-2026"
+      ]
+    ]
+  },
+  {
     "date": "2026-12-10",
     "qid": "d20261210",
     "text": "Faut-il interdire une partie des frais bancaires facturés en cas d'incident de paiement ?",
