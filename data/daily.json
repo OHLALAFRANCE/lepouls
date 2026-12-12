@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-12",
+    "qid": "d20261212",
+    "text": "Faut-il passer la durée légale du travail de 35 à 36 heures pour financer une retraite par capitalisation ?",
+    "ctx": "Le député Pierre Cazeneuve (EPR) propose de payer l'heure en plus, sa majoration alimentant un compte retraite individuel. Les salariés au forfait jours travailleraient sept jours de plus par an, et le gain pour la retraite dépendrait des rendements financiers.",
+    "theme": "travail",
+    "origin": "centre",
+    "src": [
+      [
+        "Politique Matin, 11 déc. 2026",
+        "https://www.politiquematin.fr/pierre-cazeneuve-lci-36-heures-retraites-11-decembre-2026"
+      ]
+    ]
+  },
+  {
     "date": "2026-12-11",
     "qid": "d20261211",
     "text": "Faut-il revenir à un mandat présidentiel de sept ans ?",
