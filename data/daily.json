@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-13",
+    "qid": "d20261213",
+    "text": "Faut-il supprimer le 49.3, qui permet d'adopter un texte sans vote de l'Assemblée ?",
+    "ctx": "Emmanuelle Mignon et Gilles Finchelstein le jugent utile tant qu'il n'y a pas de majorité. Finchelstein regrette qu'un texte soit « considéré comme adopté sans vote direct sur son contenu » et cite des alternatives : proportionnelle, censure constructive.",
+    "theme": "institutions",
+    "origin": "transpartisan",
+    "src": [
+      [
+        "Politique Matin, 12 déc. 2026",
+        "https://www.politiquematin.fr/emmanuelle-mignon-gilles-finchelstein-france-inter-49-3-12-decembre-2026"
+      ]
+    ]
+  },
+  {
     "date": "2026-12-12",
     "qid": "d20261212",
     "text": "Faut-il passer la durée légale du travail de 35 à 36 heures pour financer une retraite par capitalisation ?",
