@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-15",
+    "qid": "d20261215",
+    "text": "Faut-il supprimer la carte scolaire, qui affecte les élèves à un établissement selon leur domicile ?",
+    "ctx": "Le sujet divise la droite : le maire de Meaux Jean-François Copé écarte cette suppression, en désaccord sur ce point avec David Lisnard. François Bayrou conteste lui aussi les propositions de Lisnard sur l'école.",
+    "theme": "éducation",
+    "origin": "droite",
+    "src": [
+      [
+        "Politique Matin, 14 déc. 2026",
+        "https://www.politiquematin.fr/jean-francois-cope-bfmtv-david-lisnard-majorite-14-decembre-2026"
+      ],
+      [
+        "Politique Matin, 13 déc. 2026",
+        "https://www.politiquematin.fr/invites-politiques-13-decembre-2026"
+      ]
+    ]
+  },
+  {
     "date": "2026-12-14",
     "qid": "d20261214",
     "text": "Faut-il mettre la Sécurité sociale en concurrence avec d'autres organismes ?",
