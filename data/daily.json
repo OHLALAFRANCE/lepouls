@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-16",
+    "qid": "d20261216",
+    "text": "Faut-il que la France négocie une dérogation aux règles européennes sur l'asile, comme le Danemark ?",
+    "ctx": "David Lisnard le propose, avec une révision de la Constitution pour faire primer le droit français sur la Convention européenne des droits de l'homme. Le statut danois repose sur un protocole propre à ce pays, et une révision constitutionnelle seule ne suffirait pas.",
+    "theme": "immigration",
+    "origin": "droite",
+    "src": [
+      [
+        "Politique Matin, 15 déc. 2026",
+        "https://www.politiquematin.fr/david-lisnard-express-asile-derogation-danemark-15-decembre-2026"
+      ]
+    ]
+  },
+  {
     "date": "2026-12-15",
     "qid": "d20261215",
     "text": "Faut-il supprimer la carte scolaire, qui affecte les élèves à un établissement selon leur domicile ?",
