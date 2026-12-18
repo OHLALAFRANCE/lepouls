@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-18",
+    "qid": "d20261218",
+    "text": "Faut-il obliger les jeunes médecins à exercer trois ans dans un territoire qui manque de médecins ?",
+    "ctx": "Natacha Polony le propose, sous peine de déconventionnement, car former plus de médecins prendra du temps. Elle promet d'abord une négociation avec la profession ; ni les exceptions ni le choix des territoires ne sont précisés.",
+    "theme": "santé",
+    "origin": "actualité",
+    "src": [
+      [
+        "Politique Matin, 17 déc. 2026",
+        "https://politiquematin.fr/natacha-polony-franceinfo-deserts-medicaux-service-obligatoire-17-decembre-2026"
+      ]
+    ]
+  },
+  {
     "date": "2026-12-17",
     "qid": "d20261217",
     "text": "Faut-il baisser de 50 milliards d'euros les impôts de production en réduisant d'autant les aides aux entreprises ?",
