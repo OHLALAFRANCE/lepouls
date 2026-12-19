@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-19",
+    "qid": "d20261219",
+    "text": "Faut-il réduire l'audiovisuel public à une radio et une télévision, en privatisant le reste ?",
+    "ctx": "Charles Alloncle, porte-parole de Marine Le Pen, veut recentrer le service public sur l'info locale, ultramarine et internationale. L'ex-patron de Radio France Mathieu Gallet préfère regrouper les sociétés publiques et doute qu'un service réduit puisse financer sport et création.",
+    "theme": "société",
+    "origin": "RN",
+    "src": [
+      [
+        "Politique Matin, 18 déc. 2026",
+        "https://www.politiquematin.fr/charles-alloncle-bfmtv-audiovisuel-public-privatisation-18-decembre-2026"
+      ]
+    ]
+  },
+  {
     "date": "2026-12-18",
     "qid": "d20261218",
     "text": "Faut-il obliger les jeunes médecins à exercer trois ans dans un territoire qui manque de médecins ?",
