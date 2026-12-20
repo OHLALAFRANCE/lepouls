@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-20",
+    "qid": "d20261220",
+    "text": "Faut-il mettre fin aux anciens contrats d'achat d'électricité solaire à tarif garanti pour réduire les dépenses ?",
+    "ctx": "Le budget 2027 y met fin en 2027, avec un nouveau contrat possible pour les petites installations agricoles. Agnès Pannier-Runacher (EPR) saisit le Conseil constitutionnel : plus de 220 000 personnes ont investi en comptant sur ces engagements de l'État.",
+    "theme": "environnement",
+    "origin": "actualité",
+    "src": [
+      [
+        "Politique Matin, 19 déc. 2026",
+        "https://www.politiquematin.fr/agnes-pannier-runacher-franceinfo-recours-contrats-photovoltaiques-budget-19-decembre-2026"
+      ]
+    ]
+  },
+  {
     "date": "2026-12-19",
     "qid": "d20261219",
     "text": "Faut-il réduire l'audiovisuel public à une radio et une télévision, en privatisant le reste ?",
