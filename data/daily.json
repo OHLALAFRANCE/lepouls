@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-21",
+    "qid": "d20261221",
+    "text": "Faut-il arrêter l'aide financière de la France à l'Ukraine, tout en maintenant l'aide militaire ?",
+    "ctx": "Marine Le Pen veut mettre fin à l'aide financière tout en continuant à livrer du matériel et à former des soldats ukrainiens. Robert Ménard juge que cela « risquerait de fragiliser l'Ukraine dans sa résistance à l'invasion russe ».",
+    "theme": "défense",
+    "origin": "RN",
+    "src": [
+      [
+        "Politique Matin, 20 déc. 2026",
+        "https://www.politiquematin.fr/robert-menard-bfmtv-marine-le-pen-aide-ukraine-20-decembre-2026"
+      ]
+    ]
+  },
+  {
     "date": "2026-12-20",
     "qid": "d20261220",
     "text": "Faut-il mettre fin aux anciens contrats d'achat d'électricité solaire à tarif garanti ?",
