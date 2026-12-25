@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-25",
+    "qid": "d20261225",
+    "text": "Faut-il supprimer les subventions publiques des associations qui donnent une consigne de vote ?",
+    "ctx": "Andréa Kotarac, porte-parole de Marine Le Pen, le propose pour toute consigne pour ou contre le RN, en préservant l'aide aux associations contre la pauvreté. En novembre, la ministre Ferrari s'était opposée au projet de couper les fonds d'associations jugées politisées.",
+    "theme": "société",
+    "origin": "RN",
+    "src": [
+      [
+        "Politique Matin, 24 déc. 2026",
+        "https://www.politiquematin.fr/andrea-kotarac-france-2-subventions-associations-vote-rn-24-decembre-2026"
+      ],
+      [
+        "Politique Matin, 20 nov. 2026",
+        "https://www.politiquematin.fr/enjeux-politiques-retraites-logement-novembre-2026"
+      ]
+    ]
+  },
+  {
     "date": "2026-12-24",
     "qid": "d20261224",
     "text": "Faut-il que la France refuse le prochain budget européen s'il réduit fortement les aides agricoles ?",
