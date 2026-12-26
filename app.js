@@ -70,7 +70,7 @@ function clearLocal(){try{localStorage.removeItem(LOCAL_KEY);}catch(e){}}
 /* Results are hidden the day before and the day of each round (French law), Paris time. */
 function inBlackout(){
   const p=new Intl.DateTimeFormat("sv-SE",{timeZone:"Europe/Paris",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hour12:false}).format(new Date()).replace(" ","T");
-  return (p>="2027-04-17T00:00"&&p<"2027-04-18T20:00")||(p>="2027-05-01T00:00"&&p<"2027-05-02T20:00");
+  return (p>="2027-04-10T00:00"&&p<"2027-04-11T20:00")||(p>="2027-04-17T00:00"&&p<"2027-04-18T20:00")||(p>="2027-04-24T00:00"&&p<"2027-04-25T20:00")||(p>="2027-05-01T00:00"&&p<"2027-05-02T20:00");
 }
 
 

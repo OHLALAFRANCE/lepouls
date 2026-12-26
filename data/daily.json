@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-26",
+    "qid": "d20261226",
+    "text": "Faut-il organiser le second tour de la présidentielle le 25 avril plutôt que le 2 mai ?",
+    "ctx": "Le second tour est désormais fixé au 25 avril, deux semaines après le premier, le 11 ; le décret n'est pas encore publié. François-Xavier Bellamy y voit un délai pour répondre à d'éventuels incidents du 1er Mai. Alexis Corbière juge ce risque prévisible et craint un précédent.",
+    "theme": "institutions",
+    "origin": "actualité",
+    "src": [
+      [
+        "Politique Matin, 24 déc. 2026",
+        "https://www.politiquematin.fr/alexis-corbiere-franceinfo-presidentielle-calendrier-24-decembre-2026"
+      ]
+    ]
+  },
+  {
     "date": "2026-12-25",
     "qid": "d20261225",
     "text": "Faut-il supprimer les subventions publiques des associations qui donnent une consigne de vote ?",

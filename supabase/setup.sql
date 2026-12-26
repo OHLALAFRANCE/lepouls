@@ -73,7 +73,9 @@ declare
   paris timestamp := now() at time zone 'Europe/Paris';
   result jsonb;
 begin
-  if (paris >= '2027-04-17 00:00' and paris < '2027-04-18 20:00')
+  if (paris >= '2027-04-10 00:00' and paris < '2027-04-11 20:00')
+  or (paris >= '2027-04-17 00:00' and paris < '2027-04-18 20:00')
+  or (paris >= '2027-04-24 00:00' and paris < '2027-04-25 20:00')
   or (paris >= '2027-05-01 00:00' and paris < '2027-05-02 20:00') then
     return jsonb_build_object('blackout', true);
   end if;
