@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-27",
+    "qid": "d20261227",
+    "text": "Faut-il qu'un nouveau président puisse remplacer le gouverneur de la Banque de France avant la fin de son mandat ?",
+    "ctx": "Jean-Luc Mélenchon demanderait le départ d'Emmanuel Moulin, à qui il reproche de prendre position dans le débat électoral. Le droit français et européen ne permet une révocation qu'en cas d'incapacité ou de faute grave et interdit toute instruction du gouvernement aux banques centrales.",
+    "theme": "Europe",
+    "origin": "gauche",
+    "src": [
+      [
+        "Politique Matin, 26 déc. 2026",
+        "https://www.politiquematin.fr/banque-france-revocation-gouverneur-mandat-president"
+      ]
+    ]
+  },
+  {
     "date": "2026-12-26",
     "qid": "d20261226",
     "text": "Faut-il organiser le second tour de la présidentielle le 25 avril plutôt que le 2 mai ?",
