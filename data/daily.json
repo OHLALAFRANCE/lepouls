@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-29",
+    "qid": "d20261229",
+    "text": "Faut-il que la France convoque l'ambassadeur des États-Unis après les frappes américaines à Cuba ?",
+    "ctx": "Dominique de Villepin le souhaite et veut une condamnation au Conseil européen et à l'ONU. Prisca Thevenot (EPR) appelle à éviter l'escalade et à privilégier la diplomatie et l'Europe. En 2003, Paris avait condamné la guerre en Irak sans sanctionner Washington.",
+    "theme": "défense",
+    "origin": "transpartisan",
+    "src": [
+      [
+        "Politique Matin, 28 déc. 2026",
+        "https://www.politiquematin.fr/dominique-de-villepin-lci-ambassadeur-americain-cuba-28-decembre-2026"
+      ],
+      [
+        "Polyfact, 28 déc. 2026",
+        "https://www.polyfact.com/blog/matinales-detaillees/2026-12-28"
+      ]
+    ]
+  },
+  {
     "date": "2026-12-28",
     "qid": "d20261228",
     "text": "Faut-il que l'État couvre les frais d'annulation liés au changement de dates de la présidentielle ?",
