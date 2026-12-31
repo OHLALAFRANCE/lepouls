@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-31",
+    "qid": "d20261231",
+    "text": "Faut-il que les parents choisissent l'école de leur enfant, le financement suivant les élèves inscrits ?",
+    "ctx": "C'est le « crédit éducation » de David Lisnard, que Guillaume Kasbarian oppose à la sectorisation. Restent des objections : tous les parents n'ont pas la même information, les familles isolées ont peu de choix, et les écoles perdant des élèves devraient couvrir leurs coûts fixes.",
+    "theme": "éducation",
+    "origin": "droite",
+    "src": [
+      [
+        "Politique Matin, 30 déc. 2026",
+        "https://www.politiquematin.fr/guillaume-kasbarian-bfmtv-credit-education-david-lisnard-30-decembre-2026"
+      ]
+    ]
+  },
+  {
     "date": "2026-12-30",
     "qid": "d20261230",
     "text": "Faut-il plafonner à 5 milliards d'euros la contribution nette de la France au budget européen ?",
