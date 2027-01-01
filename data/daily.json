@@ -1,5 +1,19 @@
 [
   {
+    "date": "2027-01-01",
+    "qid": "d20270101",
+    "text": "Faut-il indemniser sans pouvoir le contester tout malade présent en Polynésie lors des essais nucléaires ?",
+    "ctx": "La loi validée par le Conseil constitutionnel présume l'exposition, à condition de prouver sa présence et une maladie reconnue. Le député Didier Le Gac réclame vite les décrets. Le gouvernement craint d'indemniser des maladies sans lien avec les essais.",
+    "theme": "santé",
+    "origin": "transpartisan",
+    "src": [
+      [
+        "Politique Matin, 31 déc. 2026",
+        "https://www.politiquematin.fr/didier-le-gac-franceinfo-essais-nucleaires-indemnisation-31-decembre-2026"
+      ]
+    ]
+  },
+  {
     "date": "2026-12-31",
     "qid": "d20261231",
     "text": "Faut-il que les parents choisissent l'école de leur enfant, le financement suivant les élèves inscrits ?",
